@@ -1,0 +1,6 @@
+{
+  "name": "9:16 Reel Storyboard & Script Generator",
+  "description": "An AI-powered storyboard builder and visual 9:16 vertical simulator for Instagram Reels, YouTube Shorts, and TikTok scripts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
